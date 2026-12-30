@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>冰箱便利貼食譜</title>
+<script src="ai-backup.js"></script>
 <meta name="description" content="輸入手邊幾樣食材，自動配出家常食譜，以便利貼呈現，可下載 PDF 並用五星評分。">
 <meta name="theme-color" content="#e0849b">
 <link rel="manifest" href="manifest.json">
@@ -383,7 +384,7 @@ function geminiModelFix(m){var r={'gemini-2.5-flash': 'gemini-3.6-flash', 'gemin
     {label:"☕ 咖啡時光", items:["咖啡", "牛奶", "黑糖", "柳橙", "可可粉"]},
     {label:"🍓 水果鮮奶", items:["牛奶", "草莓", "香蕉", "芒果", "優格"]}
   ];
-  var AI_DEFAULT_MODEL = {gemini:"gemini-3.5-flash", openrouter:"google/gemini-3.5-flash", openai:"gpt-5-mini", claude:"claude-haiku-5-5"};
+  var AI_DEFAULT_MODEL = {gemini:"gemini-3.6-flash", openrouter:"google/gemini-3.6-flash", openai:"gpt-6.1-terra", claude:"claude-haiku-5-5"};
   var STORE = {ings:"fridgeRecipeNotesIngredients", ratings:"fridgeRecipeNotesRatings", api:"fridgeRecipeNotesApi", ai:"fridgeRecipeNotesAiRecipes", favs:"fridgeRecipeNotesFavorites", drinkIngs:"fridgeRecipeNotesDrinkIngredients", mode:"fridgeRecipeNotesMode"};
 
   // 同義詞 → 標準名稱（比對前先轉換）
